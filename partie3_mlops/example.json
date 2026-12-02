@@ -1,0 +1,21 @@
+{
+  "client_id": "CLT00001",
+  "age": 60,
+  "situation_familiale": "En couple",
+  "profession": "Indépendant",
+  "region": "Occitanie",
+  "anciennete_mois": 48,
+  "produit_principal": "Assurance Auto",
+  "niveau_couverture": "Essentiel",
+  "canal_souscription": "Courtier",
+  "prime_mensuelle_eur": 94.62,
+  "nb_sinistres_12m": 1,
+  "montant_sinistres_eur": 1876.24,
+  "nb_appels_support_12m": 0.0,
+  "nb_avenants_contrat": 2,
+  "retard_paiement_nb": 0,
+  "score_satisfaction": 2.0,
+  "resiliation_anterieure": 0,
+  "date_souscription": "2022-04-15",
+  "date_derniere_interaction": "2024-03-07"
+}

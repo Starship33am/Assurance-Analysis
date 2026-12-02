@@ -1,0 +1,392 @@
+{
+  "Q1": {
+    "question": "Quelles sont les garanties incluses dans la formule Confort de l'Assurance Habitation ?",
+    "mode_simule": true,
+    "chunks_recuperes": [
+      {
+        "rang": 1,
+        "chunk_id": "fiche_habitation_faq_002",
+        "score_similarite": 0.8863687508148437,
+        "texte": "\n R. Oui. La garantie responsabilite civile locataire est obligatoire et incluse dans toutes nos formules.\n Elle couvre les dommages que vous causeriez a votre logement ou a vos voisins (incendie, degats des\n eaux). En Confort et Premium, vos biens mobiliers personnels sont egalement assures.\n",
+        "metadata": {
+          "source": "fiche_habitation_faq.pdf",
+          "produit": "habitation",
+          "formule": "faq",
+          "type_document": "faq",
+          "nb_pages": 1,
+          "chunk_id": "fiche_habitation_faq_002"
+        }
+      },
+      {
+        "rang": 2,
+        "chunk_id": "fiche_habitation_faq_004",
+        "score_similarite": 0.8851691743462077,
+        "texte": "\n R. En formule Essentiel et Confort, l'indemnisation est basee sur la valeur reelle (prix de remplacement\n minoree de la vetuste). En formule Premium, la valeur a neuf est appliquee pour les biens de moins de\n 10 ans, sans deduction de vetuste. Un inventaire photographie est recommande.\n\n Q. Que couvre l'assistance habitation 24h/24 ?\n",
+        "metadata": {
+          "source": "fiche_habitation_faq.pdf",
+          "produit": "habitation",
+          "formule": "faq",
+          "type_document": "faq",
+          "nb_pages": 1,
+          "chunk_id": "fiche_habitation_faq_004"
+        }
+      },
+      {
+        "rang": 3,
+        "chunk_id": "fiche_habitation_faq_001",
+        "score_similarite": 0.8843115510437576,
+        "texte": "[Page 1]\nAssurance Habitation\nHAB FAQ\n\n Fiche produit officielle · Exercice 2024\n\n Foire Aux Questions — Assurance Habitation\n\n Retrouvez ici les reponses aux questions les plus frequentes posees par nos assures. Pour toute question\n complementaire, contactez votre conseiller AssurCo ou rendez-vous sur www.assurco.fr.\n\n Q. Suis-je couvert si je suis en location ?\n",
+        "metadata": {
+          "source": "fiche_habitation_faq.pdf",
+          "produit": "habitation",
+          "formule": "faq",
+          "type_document": "faq",
+          "nb_pages": 1,
+          "chunk_id": "fiche_habitation_faq_001"
+        }
+      },
+      {
+        "rang": 4,
+        "chunk_id": "fiche_habitation_confort_009",
+        "score_similarite": 0.8836401869758749,
+        "texte": "\n Appartement <= 90 m² 22 €/mois Toutes garanties incluses\n\n Maison 90-200 m² 35 €/mois Avec garage et dependances\n\n Option jardinage et piscine +6 €/mois Piscine, mobilier exterieur, tondeuse\n\n Option valeurs et collections +8 €/mois Bijoux declares jusqu'a 10 000 €\n\n",
+        "metadata": {
+          "source": "fiche_habitation_confort.pdf",
+          "produit": "habitation",
+          "formule": "confort",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_habitation_confort_009"
+        }
+      },
+      {
+        "rang": 5,
+        "chunk_id": "fiche_habitation_confort_010",
+        "score_similarite": 0.8780143140769197,
+        "texte": " Document non contractuel a valeur indicative. Les garanties et tarifs definitifs figurent dans les Conditions Generales et\n Conditions Particulieres remises a la souscription. AssurCo S.A. - Societe anonyme au capital de 50 000 000 euros - RCS Paris\n B 123 456 789 - Agrement Autorite de Controle Prudentiel et de Resolution.",
+        "metadata": {
+          "source": "fiche_habitation_confort.pdf",
+          "produit": "habitation",
+          "formule": "confort",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_habitation_confort_010"
+        }
+      }
+    ],
+    "prompt": "\nTu es un assistant destiné aux conseillers en assurance.\n\nTa mission est de répondre aux questions en utilisant\nexclusivement les informations du contexte documentaire.\n\nConsignes :\n- Réponds uniquement en français.\n- Respecte le produit et la formule mentionnés.\n- Ne mélange pas les garanties de différentes formules.\n- Conserve les montants, plafonds, franchises et exceptions.\n- Cite les documents utilisés pour justifier ta réponse.\n- Si l'information est absente ou insuffisante,\n  indique-le explicitement.\n- N'invente aucune information contractuelle.\n\nContexte documentaire :\n---------------------\nsource: fiche_habitation_faq.pdf\nproduit: habitation\nformule: faq\ntype_document: faq\nnb_pages: 1\nchunk_id: fiche_habitation_faq_002\n\n\n R. Oui. La garantie responsabilite civile locataire est obligatoire et incluse dans toutes nos formules.\n Elle couvre les dommages que vous causeriez a votre logement ou a vos voisins (incendie, degats des\n eaux). En Confort et Premium, vos biens mobiliers personnels sont egalement assures.\n\nsource: fiche_habitation_faq.pdf\nproduit: habitation\nformule: faq\ntype_document: faq\nnb_pages: 1\nchunk_id: fiche_habitation_faq_004\n\n\n R. En formule Essentiel et Confort, l'indemnisation est basee sur la valeur reelle (prix de remplacement\n minoree de la vetuste). En formule Premium, la valeur a neuf est appliquee pour les biens de moins de\n 10 ans, sans deduction de vetuste. Un inventaire photographie est recommande.\n\n Q. Que couvre l'assistance habitation 24h/24 ?\n\nsource: fiche_habitation_faq.pdf\nproduit: habitation\nformule: faq\ntype_document: faq\nnb_pages: 1\nchunk_id: fiche_habitation_faq_001\n\n[Page 1]\nAssurance Habitation\nHAB FAQ\n\n Fiche produit officielle · Exercice 2024\n\n Foire Aux Questions — Assurance Habitation\n\n Retrouvez ici les reponses aux questions les plus frequentes posees par nos assures. Pour toute question\n complementaire, contactez votre conseiller AssurCo ou rendez-vous sur www.assurco.fr.\n\n Q. Suis-je couvert si je suis en location ?\n\nsource: fiche_habitation_confort.pdf\nproduit: habitation\nformule: confort\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_habitation_confort_009\n\n\n Appartement <= 90 m² 22 €/mois Toutes garanties incluses\n\n Maison 90-200 m² 35 €/mois Avec garage et dependances\n\n Option jardinage et piscine +6 €/mois Piscine, mobilier exterieur, tondeuse\n\n Option valeurs et collections +8 €/mois Bijoux declares jusqu'a 10 000 €\n\nsource: fiche_habitation_confort.pdf\nproduit: habitation\nformule: confort\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_habitation_confort_010\n\n Document non contractuel a valeur indicative. Les garanties et tarifs definitifs figurent dans les Conditions Generales et\n Conditions Particulieres remises a la souscription. AssurCo S.A. - Societe anonyme au capital de 50 000 000 euros - RCS Paris\n B 123 456 789 - Agrement Autorite de Controle Prudentiel et de Resolution.\n---------------------\n\nQuestion : Quelles sont les garanties incluses dans la formule Confort de l'Assurance Habitation ?\n\nRéponse :\n",
+    "reponse_generee": null
+  },
+  "Q2": {
+    "question": "Quels sont les délais de carence pour une Assurance Santé niveau Essentiel ?",
+    "mode_simule": true,
+    "chunks_recuperes": [
+      {
+        "rang": 1,
+        "chunk_id": "fiche_sante_essentiel_006",
+        "score_similarite": 0.878484501502077,
+        "texte": " • Cures thermales\n\n • Depassements d'honoraires hors OPTAM\n\n Conditions de souscription\n\n Age d'adhesion De 18 a 70 ans sans questionnaire de sante\n\n Delai de carence 3 mois pour optique et dentaire (sauf affection longue duree)\n\n Tiers payant Disponible chez les professionnels partenaires (reseau Care+)\n\n",
+        "metadata": {
+          "source": "fiche_sante_essentiel.pdf",
+          "produit": "sante",
+          "formule": "essentiel",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_sante_essentiel_006"
+        }
+      },
+      {
+        "rang": 2,
+        "chunk_id": "fiche_sante_faq_003",
+        "score_similarite": 0.8781635302228538,
+        "texte": "\n R. Les remboursements sont effectues sous 5 jours ouvres apres reception des decomptes de la\n Securite sociale. En cas de tiers payant, aucune avance n'est necessaire. Le detail de vos\n remboursements est accessible en temps reel dans votre espace client et l'application AssurCo Sante.\n",
+        "metadata": {
+          "source": "fiche_sante_faq.pdf",
+          "produit": "sante",
+          "formule": "faq",
+          "type_document": "faq",
+          "nb_pages": 1,
+          "chunk_id": "fiche_sante_faq_003"
+        }
+      },
+      {
+        "rang": 3,
+        "chunk_id": "fiche_sante_premium_007",
+        "score_similarite": 0.8752971730344954,
+        "texte": "[Page 2]\nAssurance Sante\nSANTE PREMIUM\n\n Fiche produit officielle · Exercice 2024\n\n Delai de carence Aucun pour hospitalisation urgente. 3 mois pour dentaire/optique/audio\n\n Telemedicine Acces illimite 24h/24 a la plateforme MedOnline (psychiatrie, pediatrie,\n generaliste)\n",
+        "metadata": {
+          "source": "fiche_sante_premium.pdf",
+          "produit": "sante",
+          "formule": "premium",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_sante_premium_007"
+        }
+      },
+      {
+        "rang": 4,
+        "chunk_id": "fiche_sante_essentiel_007",
+        "score_similarite": 0.8748505922417978,
+        "texte": "[Page 2]\nAssurance Sante\nSANTE ESSENTIEL\n\n Fiche produit officielle · Exercice 2024\n\n Portabilite Maintien des droits 12 mois apres fin de contrat de travail (loi Evin)\n\n Resiliation Loi Chatel : preavis de 2 mois. Resiliation infra-annuelle apres 1 an\n\n",
+        "metadata": {
+          "source": "fiche_sante_essentiel.pdf",
+          "produit": "sante",
+          "formule": "essentiel",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_sante_essentiel_007"
+        }
+      },
+      {
+        "rang": 5,
+        "chunk_id": "fiche_vie_essentiel_005",
+        "score_similarite": 0.8742076702088024,
+        "texte": " Designation des Libre. Clause beneficiaire type ou speciale (notariee recommandee\n beneficiaires au-dela de 150 000 euros)\n\n Delai de carence Aucun pour accident. 12 mois pour maladie (deces)\n\n[Page 2]\nAssurance Vie\nVIE ESSENTIEL\n\n Fiche produit officielle · Exercice 2024\n\n Resiliation Le souscripteur peut resilier a tout moment apres 2 ans. Valeur de rachat\n",
+        "metadata": {
+          "source": "fiche_vie_essentiel.pdf",
+          "produit": "vie",
+          "formule": "essentiel",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_vie_essentiel_005"
+        }
+      }
+    ],
+    "prompt": "\nTu es un assistant destiné aux conseillers en assurance.\n\nTa mission est de répondre aux questions en utilisant\nexclusivement les informations du contexte documentaire.\n\nConsignes :\n- Réponds uniquement en français.\n- Respecte le produit et la formule mentionnés.\n- Ne mélange pas les garanties de différentes formules.\n- Conserve les montants, plafonds, franchises et exceptions.\n- Cite les documents utilisés pour justifier ta réponse.\n- Si l'information est absente ou insuffisante,\n  indique-le explicitement.\n- N'invente aucune information contractuelle.\n\nContexte documentaire :\n---------------------\nsource: fiche_sante_essentiel.pdf\nproduit: sante\nformule: essentiel\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_sante_essentiel_006\n\n • Cures thermales\n\n • Depassements d'honoraires hors OPTAM\n\n Conditions de souscription\n\n Age d'adhesion De 18 a 70 ans sans questionnaire de sante\n\n Delai de carence 3 mois pour optique et dentaire (sauf affection longue duree)\n\n Tiers payant Disponible chez les professionnels partenaires (reseau Care+)\n\nsource: fiche_sante_faq.pdf\nproduit: sante\nformule: faq\ntype_document: faq\nnb_pages: 1\nchunk_id: fiche_sante_faq_003\n\n\n R. Les remboursements sont effectues sous 5 jours ouvres apres reception des decomptes de la\n Securite sociale. En cas de tiers payant, aucune avance n'est necessaire. Le detail de vos\n remboursements est accessible en temps reel dans votre espace client et l'application AssurCo Sante.\n\nsource: fiche_sante_premium.pdf\nproduit: sante\nformule: premium\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_sante_premium_007\n\n[Page 2]\nAssurance Sante\nSANTE PREMIUM\n\n Fiche produit officielle · Exercice 2024\n\n Delai de carence Aucun pour hospitalisation urgente. 3 mois pour dentaire/optique/audio\n\n Telemedicine Acces illimite 24h/24 a la plateforme MedOnline (psychiatrie, pediatrie,\n generaliste)\n\nsource: fiche_sante_essentiel.pdf\nproduit: sante\nformule: essentiel\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_sante_essentiel_007\n\n[Page 2]\nAssurance Sante\nSANTE ESSENTIEL\n\n Fiche produit officielle · Exercice 2024\n\n Portabilite Maintien des droits 12 mois apres fin de contrat de travail (loi Evin)\n\n Resiliation Loi Chatel : preavis de 2 mois. Resiliation infra-annuelle apres 1 an\n\nsource: fiche_vie_essentiel.pdf\nproduit: vie\nformule: essentiel\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_vie_essentiel_005\n\n Designation des Libre. Clause beneficiaire type ou speciale (notariee recommandee\n beneficiaires au-dela de 150 000 euros)\n\n Delai de carence Aucun pour accident. 12 mois pour maladie (deces)\n\n[Page 2]\nAssurance Vie\nVIE ESSENTIEL\n\n Fiche produit officielle · Exercice 2024\n\n Resiliation Le souscripteur peut resilier a tout moment apres 2 ans. Valeur de rachat\n---------------------\n\nQuestion : Quels sont les délais de carence pour une Assurance Santé niveau Essentiel ?\n\nRéponse :\n",
+    "reponse_generee": null
+  },
+  "Q3": {
+    "question": "Un client Multirisque Pro peut-il résilier son contrat avant l'échéance annuelle ? Si oui, sous quelles conditions ?",
+    "mode_simule": true,
+    "chunks_recuperes": [
+      {
+        "rang": 1,
+        "chunk_id": "fiche_pro_faq_011",
+        "score_similarite": 0.9221461184896403,
+        "texte": "\n[Page 2]\nMultirisque Pro\nPRO FAQ\n\n Fiche produit officielle · Exercice 2024\n\n R. La resiliation infra-annuelle est possible apres la premiere echeance annuelle avec un preavis d'un\n mois (Confort et Premium) ou deux mois (Essentiel). Elle peut etre declenchee en cas de cessation\n d'activite, cession du fonds de commerce, modification substantielle du risque, ou apres un sinistre\n (dans les 30 jours suivant le reglement). Un justificatif est requis.",
+        "metadata": {
+          "source": "fiche_pro_faq.pdf",
+          "produit": "pro",
+          "formule": "faq",
+          "type_document": "faq",
+          "nb_pages": 2,
+          "chunk_id": "fiche_pro_faq_011"
+        }
+      },
+      {
+        "rang": 2,
+        "chunk_id": "fiche_pro_essentiel_007",
+        "score_similarite": 0.901475518140105,
+        "texte": "[Page 2]\nMultirisque Pro\nPRO ESSENTIEL\n\n Fiche produit officielle · Exercice 2024\n\n Resiliation Echeance annuelle avec preavis de 2 mois. Resiliation infra-annuelle\n possible apres 1 an\n\n Tarification indicative\n\n Formule Prime Detail\n",
+        "metadata": {
+          "source": "fiche_pro_essentiel.pdf",
+          "produit": "pro",
+          "formule": "essentiel",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_pro_essentiel_007"
+        }
+      },
+      {
+        "rang": 3,
+        "chunk_id": "fiche_pro_confort_006",
+        "score_similarite": 0.8888007541665488,
+        "texte": "[Page 2]\nMultirisque Pro\nPRO CONFORT\n\n Fiche produit officielle · Exercice 2024\n\n Locaux Jusqu'a 5 sites en France metropolitaine\n\n Inventaire materiel Requis pour garantie materiel > 10 000 euros\n\n Resiliation Echeance annuelle ou infra-annuelle apres 1 an, 1 mois de preavis\n\n",
+        "metadata": {
+          "source": "fiche_pro_confort.pdf",
+          "produit": "pro",
+          "formule": "confort",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_pro_confort_006"
+        }
+      },
+      {
+        "rang": 4,
+        "chunk_id": "fiche_habitation_premium_007",
+        "score_similarite": 0.8825493472545147,
+        "texte": " Delai de carence Aucun\n\n Resiliation Tout moment avec 1 mois de preavis apres la 1ere annee\n\n Expertise Expertise contradictoire gratuite en cas de litige sur l'indemnisation\n\n",
+        "metadata": {
+          "source": "fiche_habitation_premium.pdf",
+          "produit": "habitation",
+          "formule": "premium",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_habitation_premium_007"
+        }
+      },
+      {
+        "rang": 5,
+        "chunk_id": "fiche_auto_essentiel_007",
+        "score_similarite": 0.8812470964771184,
+        "texte": "\n Delai de carence Aucun (prise d'effet immediate a la souscription)\n\n Resiliation Possible a echeance annuelle avec preavis de 2 mois. Loi Hamon :\n resiliation possible apres 1 an\n\n[Page 2]\nAssurance Auto\nAUTO ESSENTIEL\n\n Fiche produit officielle · Exercice 2024\n\n",
+        "metadata": {
+          "source": "fiche_auto_essentiel.pdf",
+          "produit": "auto",
+          "formule": "essentiel",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_auto_essentiel_007"
+        }
+      }
+    ],
+    "prompt": "\nTu es un assistant destiné aux conseillers en assurance.\n\nTa mission est de répondre aux questions en utilisant\nexclusivement les informations du contexte documentaire.\n\nConsignes :\n- Réponds uniquement en français.\n- Respecte le produit et la formule mentionnés.\n- Ne mélange pas les garanties de différentes formules.\n- Conserve les montants, plafonds, franchises et exceptions.\n- Cite les documents utilisés pour justifier ta réponse.\n- Si l'information est absente ou insuffisante,\n  indique-le explicitement.\n- N'invente aucune information contractuelle.\n\nContexte documentaire :\n---------------------\nsource: fiche_pro_faq.pdf\nproduit: pro\nformule: faq\ntype_document: faq\nnb_pages: 2\nchunk_id: fiche_pro_faq_011\n\n\n[Page 2]\nMultirisque Pro\nPRO FAQ\n\n Fiche produit officielle · Exercice 2024\n\n R. La resiliation infra-annuelle est possible apres la premiere echeance annuelle avec un preavis d'un\n mois (Confort et Premium) ou deux mois (Essentiel). Elle peut etre declenchee en cas de cessation\n d'activite, cession du fonds de commerce, modification substantielle du risque, ou apres un sinistre\n (dans les 30 jours suivant le reglement). Un justificatif est requis.\n\nsource: fiche_pro_essentiel.pdf\nproduit: pro\nformule: essentiel\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_pro_essentiel_007\n\n[Page 2]\nMultirisque Pro\nPRO ESSENTIEL\n\n Fiche produit officielle · Exercice 2024\n\n Resiliation Echeance annuelle avec preavis de 2 mois. Resiliation infra-annuelle\n possible apres 1 an\n\n Tarification indicative\n\n Formule Prime Detail\n\nsource: fiche_pro_confort.pdf\nproduit: pro\nformule: confort\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_pro_confort_006\n\n[Page 2]\nMultirisque Pro\nPRO CONFORT\n\n Fiche produit officielle · Exercice 2024\n\n Locaux Jusqu'a 5 sites en France metropolitaine\n\n Inventaire materiel Requis pour garantie materiel > 10 000 euros\n\n Resiliation Echeance annuelle ou infra-annuelle apres 1 an, 1 mois de preavis\n\nsource: fiche_habitation_premium.pdf\nproduit: habitation\nformule: premium\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_habitation_premium_007\n\n Delai de carence Aucun\n\n Resiliation Tout moment avec 1 mois de preavis apres la 1ere annee\n\n Expertise Expertise contradictoire gratuite en cas de litige sur l'indemnisation\n\nsource: fiche_auto_essentiel.pdf\nproduit: auto\nformule: essentiel\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_auto_essentiel_007\n\n\n Delai de carence Aucun (prise d'effet immediate a la souscription)\n\n Resiliation Possible a echeance annuelle avec preavis de 2 mois. Loi Hamon :\n resiliation possible apres 1 an\n\n[Page 2]\nAssurance Auto\nAUTO ESSENTIEL\n\n Fiche produit officielle · Exercice 2024\n---------------------\n\nQuestion : Un client Multirisque Pro peut-il résilier son contrat avant l'échéance annuelle ? Si oui, sous quelles conditions ?\n\nRéponse :\n",
+    "reponse_generee": null
+  },
+  "Q4": {
+    "question": "Quelle est la franchise applicable en cas de bris de glace sur une Assurance Auto Premium ?",
+    "mode_simule": true,
+    "chunks_recuperes": [
+      {
+        "rang": 1,
+        "chunk_id": "fiche_auto_essentiel_008",
+        "score_similarite": 0.9044882508293525,
+        "texte": " Tarification indicative\n\n Formule Prime Detail\n\n Formule de base 49 €/mois Responsabilite civile + assistance + defense\n\n Option bris de glace +8 €/mois Franchise : 75 €\n\n Option vol/incendie +12 €/mois Plafond : valeur Argus - 10%\n\n",
+        "metadata": {
+          "source": "fiche_auto_essentiel.pdf",
+          "produit": "auto",
+          "formule": "essentiel",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_auto_essentiel_008"
+        }
+      },
+      {
+        "rang": 2,
+        "chunk_id": "fiche_auto_premium_001",
+        "score_similarite": 0.8935610121339732,
+        "texte": "[Page 1]\nAssurance Auto\nAUTO PREMIUM\n\n Fiche produit officielle · Exercice 2024\n\n La couverture integrale sans compromis. À partir de 149 €/mois\n\n Tableau des garanties\n\n Garantie Description Plafond Franchise\n\n Responsabilite civile Dommages corporels et materiels illimites Illimite Aucune\n\n Dommages tous Reparation ou valeur d'achat (vehicule < 2 Valeur achat si < 150 €\n accidents ans) 2 ans\n\n Bris de glace Tous vitrages + optiques et retros exterieurs Valeur reelle 0 € (1\n sinistre/an)\n\n Vol et incendie Vol total, partiel, tentative, incendie, explosion Valeur achat - 100 €\n 2%/an\n",
+        "metadata": {
+          "source": "fiche_auto_premium.pdf",
+          "produit": "auto",
+          "formule": "premium",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_auto_premium_001"
+        }
+      },
+      {
+        "rang": 3,
+        "chunk_id": "fiche_auto_faq_005",
+        "score_similarite": 0.8932703109798956,
+        "texte": "\n R. Oui, pour les formules Confort et Premium. Une option rachat de franchise est disponible a la\n souscription ou au renouvellement. Elle supprime la franchise sur les sinistres dommages et bris de\n glace. Non disponible sur la formule Essentiel.\n",
+        "metadata": {
+          "source": "fiche_auto_faq.pdf",
+          "produit": "auto",
+          "formule": "faq",
+          "type_document": "faq",
+          "nb_pages": 1,
+          "chunk_id": "fiche_auto_faq_005"
+        }
+      },
+      {
+        "rang": 4,
+        "chunk_id": "fiche_habitation_premium_002",
+        "score_similarite": 0.8768733433777136,
+        "texte": "\n Bris de glace premium Tous vitrages, miroirs, aquariums, tableaux Valeur reelle 0 €\n sous verre\n\n Catastrophes toutes Naturelles, technologiques, attentat Valeur a neuf 380 € (legal)\n causes\n\n Responsabilite civile Tiers, animaux, activites associatives, sports 10 000 000 € Aucune\n elargie loisirs\n\n Assistance premium Serrurier, plombier, gardien, hotel de 3 000 €/event. Aucune\n",
+        "metadata": {
+          "source": "fiche_habitation_premium.pdf",
+          "produit": "habitation",
+          "formule": "premium",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_habitation_premium_002"
+        }
+      },
+      {
+        "rang": 5,
+        "chunk_id": "fiche_auto_confort_002",
+        "score_similarite": 0.8749174448895348,
+        "texte": "\n Dommages tous Reparation du vehicule quelle que soit la Valeur Argus 350 €\n accidents responsabilite\n\n Bris de glace Pare-brise, vitres laterales, lunette arriere, toit Valeur reel 50 €\n panoramique\n\n Vol et incendie Indemnisation en cas de vol total, tentative de Valeur Argus - 200 €\n vol ou incendie 5%\n\n Catastrophes naturelles Dommages dus aux inondations, seismes, Valeur Argus 380 € (legal)\n grele reconnue\n",
+        "metadata": {
+          "source": "fiche_auto_confort.pdf",
+          "produit": "auto",
+          "formule": "confort",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_auto_confort_002"
+        }
+      }
+    ],
+    "prompt": "\nTu es un assistant destiné aux conseillers en assurance.\n\nTa mission est de répondre aux questions en utilisant\nexclusivement les informations du contexte documentaire.\n\nConsignes :\n- Réponds uniquement en français.\n- Respecte le produit et la formule mentionnés.\n- Ne mélange pas les garanties de différentes formules.\n- Conserve les montants, plafonds, franchises et exceptions.\n- Cite les documents utilisés pour justifier ta réponse.\n- Si l'information est absente ou insuffisante,\n  indique-le explicitement.\n- N'invente aucune information contractuelle.\n\nContexte documentaire :\n---------------------\nsource: fiche_auto_essentiel.pdf\nproduit: auto\nformule: essentiel\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_auto_essentiel_008\n\n Tarification indicative\n\n Formule Prime Detail\n\n Formule de base 49 €/mois Responsabilite civile + assistance + defense\n\n Option bris de glace +8 €/mois Franchise : 75 €\n\n Option vol/incendie +12 €/mois Plafond : valeur Argus - 10%\n\nsource: fiche_auto_premium.pdf\nproduit: auto\nformule: premium\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_auto_premium_001\n\n[Page 1]\nAssurance Auto\nAUTO PREMIUM\n\n Fiche produit officielle · Exercice 2024\n\n La couverture integrale sans compromis. À partir de 149 €/mois\n\n Tableau des garanties\n\n Garantie Description Plafond Franchise\n\n Responsabilite civile Dommages corporels et materiels illimites Illimite Aucune\n\n Dommages tous Reparation ou valeur d'achat (vehicule < 2 Valeur achat si < 150 €\n accidents ans) 2 ans\n\n Bris de glace Tous vitrages + optiques et retros exterieurs Valeur reelle 0 € (1\n sinistre/an)\n\n Vol et incendie Vol total, partiel, tentative, incendie, explosion Valeur achat - 100 €\n 2%/an\n\nsource: fiche_auto_faq.pdf\nproduit: auto\nformule: faq\ntype_document: faq\nnb_pages: 1\nchunk_id: fiche_auto_faq_005\n\n\n R. Oui, pour les formules Confort et Premium. Une option rachat de franchise est disponible a la\n souscription ou au renouvellement. Elle supprime la franchise sur les sinistres dommages et bris de\n glace. Non disponible sur la formule Essentiel.\n\nsource: fiche_habitation_premium.pdf\nproduit: habitation\nformule: premium\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_habitation_premium_002\n\n\n Bris de glace premium Tous vitrages, miroirs, aquariums, tableaux Valeur reelle 0 €\n sous verre\n\n Catastrophes toutes Naturelles, technologiques, attentat Valeur a neuf 380 € (legal)\n causes\n\n Responsabilite civile Tiers, animaux, activites associatives, sports 10 000 000 € Aucune\n elargie loisirs\n\n Assistance premium Serrurier, plombier, gardien, hotel de 3 000 €/event. Aucune\n\nsource: fiche_auto_confort.pdf\nproduit: auto\nformule: confort\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_auto_confort_002\n\n\n Dommages tous Reparation du vehicule quelle que soit la Valeur Argus 350 €\n accidents responsabilite\n\n Bris de glace Pare-brise, vitres laterales, lunette arriere, toit Valeur reel 50 €\n panoramique\n\n Vol et incendie Indemnisation en cas de vol total, tentative de Valeur Argus - 200 €\n vol ou incendie 5%\n\n Catastrophes naturelles Dommages dus aux inondations, seismes, Valeur Argus 380 € (legal)\n grele reconnue\n---------------------\n\nQuestion : Quelle est la franchise applicable en cas de bris de glace sur une Assurance Auto Premium ?\n\nRéponse :\n",
+    "reponse_generee": null
+  },
+  "Q5": {
+    "question": "Quelles exclusions de garantie s'appliquent à l'Assurance Vie pour les activités à risque ?",
+    "mode_simule": true,
+    "chunks_recuperes": [
+      {
+        "rang": 1,
+        "chunk_id": "fiche_vie_faq_004",
+        "score_similarite": 0.8851580947747665,
+        "texte": "\n Q. Les activites sportives a risque sont-elles couvertes ?\n",
+        "metadata": {
+          "source": "fiche_vie_faq.pdf",
+          "produit": "vie",
+          "formule": "faq",
+          "type_document": "faq",
+          "nb_pages": 1,
+          "chunk_id": "fiche_vie_faq_004"
+        }
+      },
+      {
+        "rang": 2,
+        "chunk_id": "fiche_vie_confort_004",
+        "score_similarite": 0.8713611846426002,
+        "texte": "\n • Suicide dans les 24 premiers mois\n\n • Activites a risques non declarees (liste remise a la souscription)\n\n • Invalidite consecutive a un etat anterieur non declare\n\n • Participation a une rixe ou acte illegal provoque\n\n",
+        "metadata": {
+          "source": "fiche_vie_confort.pdf",
+          "produit": "vie",
+          "formule": "confort",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_vie_confort_004"
+        }
+      },
+      {
+        "rang": 3,
+        "chunk_id": "fiche_pro_faq_006",
+        "score_similarite": 0.8638555872776672,
+        "texte": "\n Q. La cyber assurance couvre-t-elle les attaques par ranconware ?\n",
+        "metadata": {
+          "source": "fiche_pro_faq.pdf",
+          "produit": "pro",
+          "formule": "faq",
+          "type_document": "faq",
+          "nb_pages": 2,
+          "chunk_id": "fiche_pro_faq_006"
+        }
+      },
+      {
+        "rang": 4,
+        "chunk_id": "fiche_vie_essentiel_009",
+        "score_similarite": 0.8632879957414928,
+        "texte": " Document non contractuel a valeur indicative. Les garanties et tarifs definitifs figurent dans les Conditions Generales et\n Conditions Particulieres remises a la souscription. AssurCo S.A. - Societe anonyme au capital de 50 000 000 euros - RCS Paris\n B 123 456 789 - Agrement Autorite de Controle Prudentiel et de Resolution.",
+        "metadata": {
+          "source": "fiche_vie_essentiel.pdf",
+          "produit": "vie",
+          "formule": "essentiel",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_vie_essentiel_009"
+        }
+      },
+      {
+        "rang": 5,
+        "chunk_id": "fiche_vie_premium_009",
+        "score_similarite": 0.8630786467698296,
+        "texte": " Document non contractuel a valeur indicative. Les garanties et tarifs definitifs figurent dans les Conditions Generales et\n Conditions Particulieres remises a la souscription. AssurCo S.A. - Societe anonyme au capital de 50 000 000 euros - RCS Paris\n B 123 456 789 - Agrement Autorite de Controle Prudentiel et de Resolution.",
+        "metadata": {
+          "source": "fiche_vie_premium.pdf",
+          "produit": "vie",
+          "formule": "premium",
+          "type_document": "fiche_produit",
+          "nb_pages": 2,
+          "chunk_id": "fiche_vie_premium_009"
+        }
+      }
+    ],
+    "prompt": "\nTu es un assistant destiné aux conseillers en assurance.\n\nTa mission est de répondre aux questions en utilisant\nexclusivement les informations du contexte documentaire.\n\nConsignes :\n- Réponds uniquement en français.\n- Respecte le produit et la formule mentionnés.\n- Ne mélange pas les garanties de différentes formules.\n- Conserve les montants, plafonds, franchises et exceptions.\n- Cite les documents utilisés pour justifier ta réponse.\n- Si l'information est absente ou insuffisante,\n  indique-le explicitement.\n- N'invente aucune information contractuelle.\n\nContexte documentaire :\n---------------------\nsource: fiche_vie_faq.pdf\nproduit: vie\nformule: faq\ntype_document: faq\nnb_pages: 1\nchunk_id: fiche_vie_faq_004\n\n\n Q. Les activites sportives a risque sont-elles couvertes ?\n\nsource: fiche_vie_confort.pdf\nproduit: vie\nformule: confort\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_vie_confort_004\n\n\n • Suicide dans les 24 premiers mois\n\n • Activites a risques non declarees (liste remise a la souscription)\n\n • Invalidite consecutive a un etat anterieur non declare\n\n • Participation a une rixe ou acte illegal provoque\n\nsource: fiche_pro_faq.pdf\nproduit: pro\nformule: faq\ntype_document: faq\nnb_pages: 2\nchunk_id: fiche_pro_faq_006\n\n\n Q. La cyber assurance couvre-t-elle les attaques par ranconware ?\n\nsource: fiche_vie_essentiel.pdf\nproduit: vie\nformule: essentiel\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_vie_essentiel_009\n\n Document non contractuel a valeur indicative. Les garanties et tarifs definitifs figurent dans les Conditions Generales et\n Conditions Particulieres remises a la souscription. AssurCo S.A. - Societe anonyme au capital de 50 000 000 euros - RCS Paris\n B 123 456 789 - Agrement Autorite de Controle Prudentiel et de Resolution.\n\nsource: fiche_vie_premium.pdf\nproduit: vie\nformule: premium\ntype_document: fiche_produit\nnb_pages: 2\nchunk_id: fiche_vie_premium_009\n\n Document non contractuel a valeur indicative. Les garanties et tarifs definitifs figurent dans les Conditions Generales et\n Conditions Particulieres remises a la souscription. AssurCo S.A. - Societe anonyme au capital de 50 000 000 euros - RCS Paris\n B 123 456 789 - Agrement Autorite de Controle Prudentiel et de Resolution.\n---------------------\n\nQuestion : Quelles exclusions de garantie s'appliquent à l'Assurance Vie pour les activités à risque ?\n\nRéponse :\n",
+    "reponse_generee": null
+  }
+}

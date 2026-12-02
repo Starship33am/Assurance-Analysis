@@ -1,0 +1,7 @@
+INFO:     Started server process [12656]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     {"event": "churn_prediction", "timestamp": "2026-12-02T12:22:38.276372+00:00", "model_version": "cc36454df108", "inputs": {"age": 60, "situation_familiale": "En couple", "profession": "Indépendant", "region": "Occitanie", "anciennete_mois": 48, "produit_principal": "Assurance Auto", "niveau_couverture": "Essentiel", "canal_souscription": "Courtier", "prime_mensuelle_eur": 94.62, "nb_sinistres_12m": 1, "montant_sinistres_eur": 1876.24, "nb_appels_support_12m": 0.0, "nb_avenants_contrat": 2, "retard_paiement_nb": 0, "score_satisfaction": 2.0, "resiliation_anterieure": 0, "date_derniere_interaction": "2024-03-07"}, "outputs": {"churn_probability": 0.610069736779305, "prediction": 1, "risk_level": "modéré"}}
+INFO:     127.0.0.1:52581 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52591 - "GET /health HTTP/1.1" 200 OK
